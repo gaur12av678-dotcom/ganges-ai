@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     cloudinary_api_key: str = ""
     cloudinary_api_secret: str = ""
     model_checkpoint: str = "checkpoints/ganges-starter.pt"
+    model_checkpoint_url: str = ""
+    tokenizer_url: str = ""
 
     model_config = SettingsConfigDict(
         env_file=".env",
