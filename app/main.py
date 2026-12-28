@@ -2,6 +2,7 @@
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -12,6 +13,19 @@ app = FastAPI(
     title=settings.app_name,
     version="0.2.0",
     description="Independent Ganges AI prototype API",
+)
+
+# GitHub Pages hosts the frontend; the API is deployed separately.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://gaur12av678-dotcom.github.io",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
+    ],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
 )
 
 
