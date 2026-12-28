@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ganges-ai-api
+    runtime: python
+    plan: free
+    buildCommand: >-
+      pip install -r requirements.txt &&
+      python -m scripts.train --data data/starter_corpus.txt --steps 100
+      --batch-size 4 --seq-len 64 --output checkpoints/ganges-starter.pt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: APP_ENV
+        value: production
+      - key: GANGES_MODEL_CHECKPOINT
+        value: checkpoints/ganges-starter.pt
