@@ -1,0 +1,13 @@
+Ganges AI is an independent experimental language model project. This small training text is only for checking that the training code runs. It is not a knowledge base and it cannot teach the model broad facts.
+
+A computer program follows instructions written by developers. A dataset is a collection of examples used during training. A tokenizer converts text into numbers so a neural network can process it. A model learns statistical patterns by predicting the next token in a sequence.
+
+A transformer is a neural network architecture that uses attention to process context. During training, the model receives a sequence and tries to predict what comes next. The training process compares its prediction with the correct next character and adjusts model parameters to reduce the error.
+
+Ganges AI starts with randomly initialized parameters. It does not load a pretrained model. This makes the project useful for learning how training works, but a tiny model trained on a tiny text file will produce limited and often incorrect output.
+
+Good training data should be accurate, relevant, diverse, and legally usable. Only use text that you created, public-domain material, or material whose licence allows this use. Do not include private information, passwords, or personal records.
+
+A search system can retrieve current pages from the web and show sources. Search results should be treated as external evidence, not as guaranteed truth. A useful assistant should distinguish retrieved information from what its language model generates.
+
+The first goal of this experiment is simple: load a text file, build a character tokenizer, train for a few steps, and save a checkpoint. Later experiments can improve the tokenizer, dataset, evaluation, retrieval, and serving system.
