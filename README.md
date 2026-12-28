@@ -13,22 +13,46 @@ An independent AI project built as a learning-first, free-tier-friendly system.
 
 ## Important expectations
 
-A small scratch-trained model is an educational prototype, not a ChatGPT- or Sarvam-level model. Strong general-purpose language ability requires substantial high-quality licensed data and compute. Free cloud tiers have limits and may sleep or become unavailable.
+A small scratch-trained model is an educational prototype, not a ChatGPT- or Sarvam-level model. Strong general-purpose language ability requires substantial high-quality licensed data and compute. Free cloud tiers have limits and may sleep or become unavailable. The current character-level model may produce incomplete or nonsensical replies.
+
+## Current chat prototype
+
+The FastAPI app serves a simple chat page at `/` and provides:
+
+- `GET /health` — API health check.
+- `GET /api/status` — checks whether the model checkpoint exists.
+- `POST /api/chat` — generates a reply using the Ganges Transformer only.
+
+### Run it
+
+1. Install dependencies: `pip install -r requirements.txt`.
+2. Train the model from the repository root, for example:
+
+   ```bash
+   python -m scripts.train --data data/starter_corpus.txt --steps 100 --batch-size 4 --seq-len 64 --output checkpoints/ganges-starter.pt
+   ```
+
+3. Keep both generated files together:
+   - `checkpoints/ganges-starter.pt`
+   - `checkpoints/ganges-starter.tokenizer.json`
+
+4. Start the app:
+
+   ```bash
+   uvicorn app.main:app --host 0.0.0.0 --port 8000
+   ```
+
+5. Open `http://localhost:8000` in your browser.
+
+The default checkpoint path is `checkpoints/ganges-starter.pt`. To use another path, set the `GANGES_MODEL_CHECKPOINT` environment variable. Model weights are excluded from Git by `.gitignore`; do not commit large checkpoints to the repository.
+
+If the checkpoint is missing, the chat page still opens but the chat API returns a clear setup message. The current model is a tiny learning experiment, not a reliable general-purpose assistant.
 
 ## Initial stack
 
 - Python
 - FastAPI
 - PyTorch
-- PostgreSQL
-- Cloudinary
+- PostgreSQL (planned)
+- Cloudinary (planned for suitable assets)
 - GitHub
-
-## Local development
-
-1. Create and activate a Python virtual environment.
-2. Install dependencies with `pip install -r requirements.txt`.
-3. Copy `.env.example` to `.env` and fill in development settings.
-4. Start the API with `uvicorn app.main:app --reload`.
-
-The API currently provides a health endpoint only. Model training, search providers, database integration, and Cloudinary integration will be added in separate tested steps.
