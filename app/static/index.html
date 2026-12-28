@@ -37,21 +37,32 @@
   </main>
   <footer>Ganges AI is an experimental scratch-trained model, not a production assistant.</footer>
   <script>
+    // Set this to the separately hosted FastAPI URL when the backend is deployed.
+    const API_BASE_URL = (window.GANGES_API_BASE_URL || '').replace(/\\/+$/, '');
     const notice=document.getElementById('notice');
     const messages=document.getElementById('messages');
     const form=document.getElementById('chat-form');
     const input=document.getElementById('message');
     const send=document.getElementById('send');
     function bubble(text,kind){const el=document.createElement('div');el.className='bubble '+kind;el.textContent=text;messages.appendChild(el);el.scrollIntoView({behavior:'smooth',block:'end'});return el;}
-    fetch('/api/status').then(r=>r.json()).then(s=>{
-      notice.textContent=s.model_ready?'Model checkpoint found. You can test Ganges AI.':'Chat interface is ready, but the trained model checkpoint is not installed on this server yet.';
-    }).catch(()=>{notice.textContent='Could not check model status.';});
+    if(API_BASE_URL){
+      fetch(API_BASE_URL+'/api/status').then(r=>r.json()).then(s=>{
+        notice.textContent=s.model_ready?'Ganges AI model is connected.':'API connected, but the model checkpoint is not installed yet.';
+      }).catch(()=>{notice.textContent='Could not reach the Ganges AI API. Check the backend URL and CORS settings.';});
+    }else{
+      notice.textContent='Ganges AI chat interface is online. The AI backend is not connected yet; GitHub Pages hosts the website only.';
+    }
     form.addEventListener('submit',async e=>{
       e.preventDefault();const message=input.value.trim();if(!message)return;
-      bubble(message,'user');input.value='';send.disabled=true;send.textContent='…';
+      bubble(message,'user');input.value='';
+      if(!API_BASE_URL){
+        bubble('The chat website is online, but the Ganges AI model server has not been connected yet. We will connect the separately hosted API next.','assistant');
+        return;
+      }
+      send.disabled=true;send.textContent='…';
       const pending=bubble('Ganges AI is thinking…','assistant');
       try{
-        const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});
+        const response=await fetch(API_BASE_URL+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});
         const data=await response.json();
         if(!response.ok)throw new Error(data.detail||'Request failed');
         pending.textContent=data.answer||'(No text generated)';
