@@ -7,11 +7,10 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from app.core.config import settings
-from ganges.inference import get_generator, ModelNotReadyError
 
 app = FastAPI(
     title=settings.app_name,
-    version="0.2.0",
+    version="0.3.0",
     description="Independent Ganges AI prototype API",
 )
 
@@ -53,17 +52,32 @@ def health_check() -> dict[str, str]:
 @app.get("/api/status")
 def model_status() -> dict[str, str | bool]:
     checkpoint = Path(settings.model_checkpoint)
+    tokenizer = checkpoint.with_suffix(".tokenizer.json")
     return {
         "app": settings.app_name,
-        "model_ready": checkpoint.is_file(),
+        "model_ready": checkpoint.is_file() and tokenizer.is_file(),
         "model_type": "Ganges Transformer (trained from random initialization)",
         "checkpoint": str(checkpoint),
+        "tokenizer_ready": tokenizer.is_file(),
     }
 
 
 @app.post("/api/chat")
 def chat(request: ChatRequest) -> dict[str, str]:
+    checkpoint = Path(settings.model_checkpoint)
+    tokenizer = checkpoint.with_suffix(".tokenizer.json")
+    if not checkpoint.is_file() or not tokenizer.is_file():
+        raise HTTPException(
+            status_code=503,
+            detail="Ganges model files are not installed yet. The API is online, "
+            "but the independently trained model is not connected.",
+        )
+
+    # Import PyTorch only when a real model checkpoint is available. This keeps
+    # the lightweight API health service within a small free instance's limits.
     try:
+        from ganges.inference import get_generator, ModelNotReadyError
+
         generator = get_generator(settings.model_checkpoint)
         answer = generator.reply(
             request.message,
@@ -72,6 +86,11 @@ def chat(request: ChatRequest) -> dict[str, str]:
         )
     except ModelNotReadyError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
+    except ImportError as exc:
+        raise HTTPException(
+            status_code=503,
+            detail="The model runtime (PyTorch) is not installed on this API instance.",
+        ) from exc
     except (ValueError, RuntimeError) as exc:
         raise HTTPException(status_code=500, detail=f"Model inference failed: {exc}") from exc
 
