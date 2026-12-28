@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Ganges AI</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:#0b1220;color:#e8eefb}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;grid-template-rows:auto 1fr auto}
+    header{padding:22px max(20px,calc((100% - 850px)/2));border-bottom:1px solid #253249;background:#101a2b}
+    .brand{font-size:22px;font-weight:750;letter-spacing:.2px}.sub{color:#9eacc2;font-size:13px;margin-top:5px}
+    main{width:min(850px,100%);margin:0 auto;padding:24px 18px;display:flex;flex-direction:column;gap:16px}
+    #notice{padding:12px 14px;border:1px solid #33435e;border-radius:12px;color:#b9c9e2;background:#111d30;font-size:13px}
+    #messages{display:flex;flex-direction:column;gap:12px;flex:1}
+    .bubble{max-width:85%;padding:13px 15px;border-radius:16px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+    .user{align-self:flex-end;background:#2459b8;color:white;border-bottom-right-radius:5px}
+    .assistant{align-self:flex-start;background:#17243a;border:1px solid #2a3b58;border-bottom-left-radius:5px}
+    form{display:flex;gap:10px;padding:10px;border:1px solid #34445e;border-radius:16px;background:#111b2d}
+    textarea{flex:1;resize:vertical;min-height:48px;max-height:150px;border:0;outline:0;background:transparent;color:#f2f6ff;font:inherit;padding:12px}
+    button{border:0;border-radius:11px;background:#3978ed;color:white;font-weight:700;padding:0 20px;cursor:pointer}
+    button:disabled{opacity:.55;cursor:wait}footer{text-align:center;color:#71819a;font-size:12px;padding:16px}
+    @media(max-width:520px){.bubble{max-width:94%}form{gap:4px}button{padding:0 13px}}
+  </style>
+</head>
+<body>
+  <header><div class="brand">🌊 Ganges AI</div><div class="sub">Independent AI • Early research prototype</div></header>
+  <main>
+    <div id="notice">Checking model status…</div>
+    <section id="messages" aria-live="polite">
+      <div class="bubble assistant">Namaste! Main Ganges AI ka early prototype hoon. Apna sawaal neeche likho. Abhi meri jawab dene ki capability bahut limited hai.</div>
+    </section>
+    <form id="chat-form">
+      <textarea id="message" maxlength="1000" placeholder="Ganges AI se kuch poochho…" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+  </main>
+  <footer>Ganges AI is an experimental scratch-trained model, not a production assistant.</footer>
+  <script>
+    const notice=document.getElementById('notice');
+    const messages=document.getElementById('messages');
+    const form=document.getElementById('chat-form');
+    const input=document.getElementById('message');
+    const send=document.getElementById('send');
+    function bubble(text,kind){const el=document.createElement('div');el.className='bubble '+kind;el.textContent=text;messages.appendChild(el);el.scrollIntoView({behavior:'smooth',block:'end'});return el;}
+    fetch('/api/status').then(r=>r.json()).then(s=>{
+      notice.textContent=s.model_ready?'Model checkpoint found. You can test Ganges AI.':'Chat interface is ready, but the trained model checkpoint is not installed on this server yet.';
+    }).catch(()=>{notice.textContent='Could not check model status.';});
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();const message=input.value.trim();if(!message)return;
+      bubble(message,'user');input.value='';send.disabled=true;send.textContent='…';
+      const pending=bubble('Ganges AI is thinking…','assistant');
+      try{
+        const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message})});
+        const data=await response.json();
+        if(!response.ok)throw new Error(data.detail||'Request failed');
+        pending.textContent=data.answer||'(No text generated)';
+      }catch(error){pending.textContent='Abhi jawab nahi mil saka: '+error.message;}
+      finally{send.disabled=false;send.textContent='Send';input.focus();}
+    });
+  </script>
+</body>
+</html>
