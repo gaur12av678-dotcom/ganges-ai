@@ -38,7 +38,7 @@
   <footer>Ganges AI is an experimental scratch-trained model, not a production assistant.</footer>
   <script>
     // Set this to the separately hosted FastAPI URL when the backend is deployed.
-    const API_BASE_URL = (window.GANGES_API_BASE_URL || '').replace(/\/+$/, '');
+    const API_BASE_URL = (window.GANGES_API_BASE_URL || 'https://ganges-ai.onrender.com').replace(/\/+$/, '');
     const notice=document.getElementById('notice');
     const messages=document.getElementById('messages');
     const form=document.getElementById('chat-form');
