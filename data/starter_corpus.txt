@@ -1,0 +1,299 @@
+### What is a computer?
+A computer is an electronic machine that accepts input, processes information, stores data, and produces output. A computer follows instructions called programs.
+
+### कंप्यूटर क्या है?
+कंप्यूटर एक इलेक्ट्रॉनिक मशीन है। यह इनपुट लेता है, निर्देशों के अनुसार जानकारी पर काम करता है, डेटा सहेजता है और आउटपुट देता है।
+
+### What is an algorithm?
+An algorithm is a finite, ordered set of clear steps used to solve a problem or complete a task.
+
+### एल्गोरिदम क्या है?
+एल्गोरिदम किसी समस्या को हल करने या काम पूरा करने के लिए बनाए गए स्पष्ट और क्रमबद्ध चरणों का समूह है।
+
+### What is a database?
+A database is an organized collection of information. A database management system helps store, search, update, and protect that information.
+
+### डेटाबेस क्या है?
+डेटाबेस व्यवस्थित जानकारी का संग्रह होता है। डेटाबेस मैनेजमेंट सिस्टम जानकारी को सहेजने, खोजने, बदलने और सुरक्षित रखने में मदद करता है।
+
+### What is the internet?
+The internet is a global network of connected computer networks. It allows devices to exchange information using agreed communication protocols.
+
+### इंटरनेट क्या है?
+इंटरनेट आपस में जुड़े कंप्यूटर नेटवर्कों का वैश्विक जाल है। यह तय संचार नियमों की मदद से उपकरणों के बीच जानकारी का आदान-प्रदान करता है।
+
+### What is a web browser?
+A web browser is software used to open and interact with websites. It requests web resources and displays supported content.
+
+### वेब ब्राउज़र क्या है?
+वेब ब्राउज़र वेबसाइट खोलने और उनसे जुड़ने वाला सॉफ्टवेयर है। यह वेब संसाधनों का अनुरोध करता है और उपलब्ध सामग्री दिखाता है।
+
+### What is programming?
+Programming is the process of writing instructions that a computer can execute. Programs can automate tasks, process data, and provide interactive services.
+
+### प्रोग्रामिंग क्या है?
+प्रोग्रामिंग कंप्यूटर के लिए निर्देश लिखने की प्रक्रिया है। प्रोग्राम काम को स्वचालित कर सकते हैं, डेटा पर काम कर सकते हैं और इंटरैक्टिव सेवाएँ दे सकते हैं।
+
+### What is Python?
+Python is a general-purpose programming language known for readable syntax. It is used in automation, education, data analysis, and many other fields.
+
+### Python क्या है?
+Python एक सामान्य उपयोग की प्रोग्रामिंग भाषा है जिसकी लिखावट अपेक्षाकृत पढ़ने योग्य है। इसका उपयोग ऑटोमेशन, शिक्षा और डेटा विश्लेषण सहित कई क्षेत्रों में होता है।
+
+### What is open-source software?
+Open-source software makes its source code available under a licence that grants specified rights to use, study, modify, and share it.
+
+### ओपन-सोर्स सॉफ्टवेयर क्या है?
+ओपन-सोर्स सॉफ्टवेयर का सोर्स कोड ऐसे लाइसेंस के तहत उपलब्ध होता है जो तय शर्तों के अनुसार उसे उपयोग करने, समझने, बदलने और साझा करने के अधिकार देता है।
+
+### What is a password manager?
+A password manager stores account credentials in an encrypted vault and can help create unique passwords. The master password must be protected carefully.
+
+### पासवर्ड मैनेजर क्या है?
+पासवर्ड मैनेजर खाते की जानकारी को एन्क्रिप्टेड वॉल्ट में रखता है और अलग-अलग मजबूत पासवर्ड बनाने में मदद कर सकता है। मास्टर पासवर्ड को सुरक्षित रखना जरूरी है।
+
+### Why are software updates important?
+Software updates can fix security weaknesses, correct defects, improve compatibility, and add features. Updates should come from trusted official sources.
+
+### सॉफ्टवेयर अपडेट क्यों जरूरी हैं?
+सॉफ्टवेयर अपडेट सुरक्षा की कमियों को ठीक कर सकते हैं, त्रुटियाँ सुधार सकते हैं, अनुकूलता बढ़ा सकते हैं और नए फीचर जोड़ सकते हैं। अपडेट भरोसेमंद आधिकारिक स्रोत से लेने चाहिए।
+
+### What is energy?
+Energy is a physical quantity associated with the ability to cause change or do work. It appears in forms such as kinetic, potential, thermal, chemical, and electrical energy.
+
+### ऊर्जा क्या है?
+ऊर्जा वह भौतिक राशि है जो कार्य करने या परिवर्तन लाने की क्षमता से जुड़ी होती है। इसके रूपों में गतिज, स्थितिज, ऊष्मीय, रासायनिक और विद्युत ऊर्जा शामिल हैं।
+
+### What is the SI unit of force?
+The SI unit of force is the newton, symbol N. One newton is the force that gives a mass of one kilogram an acceleration of one metre per second squared.
+
+### बल का SI मात्रक क्या है?
+बल का SI मात्रक न्यूटन है और इसका संकेत N है। एक न्यूटन वह बल है जो एक किलोग्राम द्रव्यमान में एक मीटर प्रति सेकंड वर्ग का त्वरण पैदा करता है।
+
+### What is photosynthesis?
+Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy into chemical energy. In plants, it commonly uses carbon dioxide and water and releases oxygen.
+
+### प्रकाश संश्लेषण क्या है?
+प्रकाश संश्लेषण वह प्रक्रिया है जिसमें पौधे, शैवाल और कुछ बैक्टीरिया प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलते हैं। पौधों में इस प्रक्रिया में सामान्यतः कार्बन डाइऑक्साइड और पानी का उपयोग होता है तथा ऑक्सीजन निकलती है।
+
+### What is an atom?
+An atom is the basic unit of a chemical element. It has a nucleus containing protons and usually neutrons, with electrons occupying regions around the nucleus.
+
+### परमाणु क्या है?
+परमाणु किसी रासायनिक तत्व की मूल इकाई है। इसके केंद्रक में प्रोटॉन और सामान्यतः न्यूट्रॉन होते हैं तथा इलेक्ट्रॉन केंद्रक के आसपास के क्षेत्रों में पाए जाते हैं।
+
+### What is a molecule?
+A molecule is a group of two or more atoms held together by chemical bonds. Some substances exist as individual molecules, while others form extended structures.
+
+### अणु क्या है?
+अणु दो या अधिक परमाणुओं का समूह है जो रासायनिक बंधों से जुड़े होते हैं। कुछ पदार्थ अलग-अलग अणुओं के रूप में होते हैं, जबकि कुछ विस्तृत संरचनाएँ बनाते हैं।
+
+### What is a prime number?
+A prime number is a whole number greater than one that has exactly two positive divisors: one and itself.
+
+### अभाज्य संख्या क्या है?
+अभाज्य संख्या एक से बड़ी ऐसी पूर्ण संख्या है जिसके ठीक दो धनात्मक भाजक होते हैं: एक और वह संख्या स्वयं।
+
+### What is a derivative in calculus?
+The derivative describes the instantaneous rate of change of a function with respect to a variable. Geometrically, it gives the slope of the tangent where the derivative exists.
+
+### कलन में अवकलज क्या है?
+अवकलज किसी चर के सापेक्ष फलन के तात्कालिक परिवर्तन की दर बताता है। ज्यामितीय रूप से, जहाँ अवकलज मौजूद हो वहाँ यह स्पर्शरेखा की ढाल देता है।
+
+### What is an integral?
+An integral can represent accumulated quantity. A definite integral often measures signed area under a curve over an interval, subject to the function and interval conditions.
+
+### समाकलन क्या है?
+समाकलन किसी मात्रा के संचय को दर्शा सकता है। निश्चित समाकलन कई स्थितियों में किसी अंतराल पर वक्र के नीचे के चिह्नित क्षेत्रफल को मापता है।
+
+### What is probability?
+Probability is a mathematical measure of how likely an event is. In the usual classical setting, it ranges from zero for an impossible event to one for a certain event.
+
+### प्रायिकता क्या है?
+प्रायिकता किसी घटना के होने की संभावना का गणितीय माप है। सामान्य शास्त्रीय स्थिति में इसका मान असंभव घटना के लिए शून्य और निश्चित घटना के लिए एक होता है।
+
+### What is a fraction?
+A fraction represents part of a whole or a ratio. Its numerator is written above the fraction bar and its denominator below it; the denominator cannot be zero.
+
+### भिन्न क्या है?
+भिन्न किसी पूर्ण वस्तु के भाग या अनुपात को दर्शाती है। अंश ऊपर और हर नीचे लिखा जाता है। हर शून्य नहीं हो सकता।
+
+### What is the water cycle?
+The water cycle describes the continuous movement of water through evaporation, condensation, precipitation, and other processes between Earth's surface and atmosphere.
+
+### जल चक्र क्या है?
+जल चक्र पृथ्वी की सतह और वायुमंडल के बीच पानी की निरंतर गति को बताता है। इसमें वाष्पीकरण, संघनन और वर्षण जैसी प्रक्रियाएँ शामिल हैं।
+
+### Why is biodiversity important?
+Biodiversity is the variety of living organisms and ecosystems. It supports ecological processes, food systems, resilience, and many resources people depend on.
+
+### जैव विविधता क्यों महत्वपूर्ण है?
+जैव विविधता जीवों और पारिस्थितिक तंत्रों की विविधता है। यह पारिस्थितिक प्रक्रियाओं, खाद्य प्रणालियों, पर्यावरण की सहनशीलता और लोगों के उपयोग के अनेक संसाधनों को सहारा देती है।
+
+### What is climate?
+Climate describes long-term patterns of weather in a region, commonly assessed over decades. Weather describes atmospheric conditions over shorter periods.
+
+### जलवायु क्या है?
+जलवायु किसी क्षेत्र के मौसम के लंबे समय के पैटर्न को बताती है, जिसे सामान्यतः कई दशकों में आँका जाता है। मौसम कम समय की वायुमंडलीय स्थिति है।
+
+### What is the Constitution of India?
+The Constitution of India is the supreme legal framework of the country. It establishes institutions, distributes public powers, and sets out rights and duties.
+
+### भारत का संविधान क्या है?
+भारत का संविधान देश का सर्वोच्च कानूनी ढाँचा है। यह संस्थाओं की स्थापना करता है, सार्वजनिक शक्तियों का बँटवारा करता है और अधिकारों तथा कर्तव्यों का वर्णन करता है।
+
+### What is a democracy?
+Democracy is a system of government in which people have a meaningful role in choosing or influencing those who govern, under the rules of the political system.
+
+### लोकतंत्र क्या है?
+लोकतंत्र ऐसी शासन व्यवस्था है जिसमें राजनीतिक व्यवस्था के नियमों के अनुसार लोगों की सरकार चुनने या उसे प्रभावित करने में सार्थक भूमिका होती है।
+
+### What is a renewable resource?
+A renewable resource is replenished naturally on a human-relevant timescale, although it can still be depleted if it is used faster than it is renewed.
+
+### नवीकरणीय संसाधन क्या है?
+नवीकरणीय संसाधन ऐसा संसाधन है जिसकी प्राकृतिक रूप से फिर से पूर्ति होती है। फिर भी यदि इसका उपयोग पुनः पूर्ति से तेज हो तो यह कम हो सकता है।
+
+### What is cloud computing?
+Cloud computing provides computing resources such as storage, servers, and software over a network. Users should review cost, privacy, security, and service limits.
+
+### क्लाउड कंप्यूटिंग क्या है?
+क्लाउड कंप्यूटिंग नेटवर्क के माध्यम से स्टोरेज, सर्वर और सॉफ्टवेयर जैसे कंप्यूटिंग संसाधन उपलब्ध कराती है। उपयोगकर्ताओं को लागत, गोपनीयता, सुरक्षा और सेवा सीमाएँ समझनी चाहिए।
+
+### What is an API?
+An application programming interface, or API, defines how software components can request services or exchange data with one another.
+
+### API क्या है?
+एप्लिकेशन प्रोग्रामिंग इंटरफेस यानी API यह तय करता है कि सॉफ्टवेयर के हिस्से एक-दूसरे से सेवा का अनुरोध या डेटा का आदान-प्रदान कैसे करेंगे।
+
+### What is machine learning?
+Machine learning is a field of computing in which systems learn patterns from data to perform tasks. Results depend on data quality, model design, and evaluation.
+
+### मशीन लर्निंग क्या है?
+मशीन लर्निंग कंप्यूटिंग का क्षेत्र है जिसमें सिस्टम डेटा से पैटर्न सीखकर काम करते हैं। परिणाम डेटा की गुणवत्ता, मॉडल के डिजाइन और मूल्यांकन पर निर्भर करते हैं।
+
+### What is a language model?
+A language model estimates patterns in sequences of tokens and can generate likely continuations. A language model may produce incorrect statements, so important claims need verification.
+
+### लैंग्वेज मॉडल क्या है?
+लैंग्वेज मॉडल टोकन के क्रम में पैटर्न का अनुमान लगाता है और संभावित अगला पाठ बना सकता है। यह गलत बातें भी बना सकता है, इसलिए महत्वपूर्ण दावों की जाँच जरूरी है।
+
+### What is a dataset?
+A dataset is a collection of related data organized for analysis, testing, or training. Its documentation should describe origin, format, quality, and permitted uses.
+
+### डेटासेट क्या है?
+डेटासेट संबंधित डेटा का ऐसा संग्रह है जिसे विश्लेषण, परीक्षण या प्रशिक्षण के लिए व्यवस्थित किया जाता है। इसके दस्तावेज़ में स्रोत, प्रारूप, गुणवत्ता और अनुमत उपयोग लिखे होने चाहिए।
+
+### Why should AI answers be checked?
+AI systems can make mistakes, omit context, or present uncertain information confidently. Verify high-impact information with reliable and current sources.
+
+### AI के जवाब जाँचना क्यों जरूरी है?
+AI सिस्टम गलती कर सकते हैं, जरूरी संदर्भ छोड़ सकते हैं या अनिश्चित जानकारी को विश्वास के साथ बता सकते हैं। महत्वपूर्ण जानकारी को भरोसेमंद और नए स्रोतों से जाँचना चाहिए।
+
+### What is a search engine?
+A search engine discovers or indexes information and helps users find relevant results for a query. Ranking systems estimate which results may be useful.
+
+### सर्च इंजन क्या है?
+सर्च इंजन जानकारी खोजता या उसका इंडेक्स बनाता है और प्रश्न के अनुसार उपयोगी परिणाम ढूँढ़ने में मदद करता है। रैंकिंग सिस्टम अनुमान लगाते हैं कि कौन-से परिणाम उपयोगी हो सकते हैं।
+
+### What is encryption?
+Encryption transforms readable information into a protected form using a key. Properly designed encryption helps protect confidentiality, but key management is also essential.
+
+### एन्क्रिप्शन क्या है?
+एन्क्रिप्शन कुंजी की मदद से पढ़ी जा सकने वाली जानकारी को सुरक्षित रूप में बदलता है। सही एन्क्रिप्शन गोपनीयता बचाने में मदद करता है, लेकिन कुंजी का सुरक्षित प्रबंधन भी जरूरी है।
+
+### What is two-factor authentication?
+Two-factor authentication asks for evidence from two different categories, such as something you know and something you have. It can reduce risk if a password is exposed.
+
+### टू-फैक्टर ऑथेंटिकेशन क्या है?
+टू-फैक्टर ऑथेंटिकेशन दो अलग-अलग प्रकार के प्रमाण माँगता है, जैसे कोई जानकारी जो आपको पता है और कोई वस्तु जो आपके पास है। पासवर्ड उजागर होने पर यह जोखिम घटा सकता है।
+
+### What is a scientific hypothesis?
+A scientific hypothesis is a proposed explanation that can be tested through observations or experiments. Evidence may support it, challenge it, or lead to revision.
+
+### वैज्ञानिक परिकल्पना क्या है?
+वैज्ञानिक परिकल्पना ऐसी प्रस्तावित व्याख्या है जिसे अवलोकन या प्रयोग से परखा जा सकता है। प्रमाण उसका समर्थन कर सकते हैं, चुनौती दे सकते हैं या उसमें बदलाव की जरूरत दिखा सकते हैं।
+
+### What is the difference between mass and weight?
+Mass measures the amount of matter and is measured in kilograms. Weight is the gravitational force on an object and is measured in newtons.
+
+### द्रव्यमान और भार में क्या अंतर है?
+द्रव्यमान पदार्थ की मात्रा का माप है और इसे किलोग्राम में मापा जाता है। भार किसी वस्तु पर लगने वाला गुरुत्वाकर्षण बल है और इसे न्यूटन में मापा जाता है।
+
+### What is an ecosystem?
+An ecosystem includes living organisms and the non-living environment interacting in an area. Energy flows through it and matter is recycled through natural processes.
+
+### पारिस्थितिक तंत्र क्या है?
+पारिस्थितिक तंत्र में किसी क्षेत्र के जीव और निर्जीव पर्यावरण एक-दूसरे के साथ क्रिया करते हैं। इसमें ऊर्जा का प्रवाह होता है और प्राकृतिक प्रक्रियाओं से पदार्थ का चक्र चलता है।
+
+### What is a balanced chemical equation?
+A balanced chemical equation has the same number of atoms of each element on both sides, consistent with conservation of atoms in a chemical reaction.
+
+### संतुलित रासायनिक समीकरण क्या है?
+संतुलित रासायनिक समीकरण में प्रत्येक तत्व के परमाणुओं की संख्या दोनों ओर समान होती है। यह रासायनिक अभिक्रिया में परमाणुओं के संरक्षण के नियम के अनुरूप है।
+
+### What is pH?
+pH is a logarithmic measure related to hydrogen ion activity in a solution. Its interpretation depends on the solution and measurement conditions.
+
+### pH क्या है?
+pH विलयन में हाइड्रोजन आयन की सक्रियता से संबंधित लघुगणकीय माप है। इसका अर्थ विलयन और मापन की परिस्थितियों पर निर्भर करता है।
+
+### What is a semiconductor?
+A semiconductor is a material whose electrical conductivity can be controlled by factors such as temperature, light, and added impurities. Semiconductors are used in electronic devices.
+
+### अर्धचालक क्या है?
+अर्धचालक ऐसा पदार्थ है जिसकी विद्युत चालकता तापमान, प्रकाश और मिलाई गई अशुद्धियों जैसे कारकों से नियंत्रित की जा सकती है। अर्धचालक इलेक्ट्रॉनिक उपकरणों में उपयोग होते हैं।
+
+### What is a network protocol?
+A network protocol is a set of rules that allows devices to communicate. Protocols define aspects such as message format, addressing, and error handling.
+
+### नेटवर्क प्रोटोकॉल क्या है?
+नेटवर्क प्रोटोकॉल नियमों का समूह है जो उपकरणों को संचार करने देता है। ये संदेश का प्रारूप, पता और त्रुटि प्रबंधन जैसी बातें तय करते हैं।
+
+### What is version control?
+Version control records changes to files over time. It helps people review history, compare versions, and collaborate on a project.
+
+### वर्जन कंट्रोल क्या है?
+वर्जन कंट्रोल समय के साथ फाइलों में हुए बदलावों का रिकॉर्ड रखता है। इससे इतिहास देखना, संस्करणों की तुलना करना और किसी प्रोजेक्ट पर मिलकर काम करना आसान होता है।
+
+### What is a unit test?
+A unit test checks a small, isolated part of a program against expected behavior. Tests help detect regressions but cannot prove a whole system is error-free.
+
+### यूनिट टेस्ट क्या है?
+यूनिट टेस्ट प्रोग्राम के छोटे और अलग हिस्से को अपेक्षित व्यवहार के विरुद्ध जाँचता है। टेस्ट पुरानी त्रुटियों की वापसी पकड़ने में मदद करते हैं, लेकिन पूरे सिस्टम को त्रुटिरहित साबित नहीं करते।
+
+### What is data privacy?
+Data privacy concerns how personal information is collected, used, stored, shared, and deleted. Collecting less data and explaining its use clearly can reduce privacy risks.
+
+### डेटा गोपनीयता क्या है?
+डेटा गोपनीयता इस बात से जुड़ी है कि व्यक्तिगत जानकारी कैसे जुटाई, उपयोग, सहेजी, साझा और हटाई जाती है। कम डेटा लेना और उसका उपयोग साफ बताना जोखिम घटा सकता है।
+
+### What is an electric circuit?
+An electric circuit is a connected path through which electric current can flow when the circuit is complete and suitable conditions are present.
+
+### विद्युत परिपथ क्या है?
+विद्युत परिपथ जुड़ा हुआ मार्ग है जिसमें परिपथ पूरा होने और उचित परिस्थितियों में विद्युत धारा बह सकती है।
+
+### What is friction?
+Friction is an interaction that resists relative motion or the tendency of motion between surfaces in contact. Its size depends on the materials and conditions.
+
+### घर्षण क्या है?
+घर्षण वह परस्पर क्रिया है जो संपर्क में मौजूद सतहों के बीच सापेक्ष गति या गति की प्रवृत्ति का विरोध करती है। इसका मान पदार्थों और परिस्थितियों पर निर्भर करता है।
+
+### What is a map scale?
+A map scale expresses the relationship between a distance on a map and the corresponding distance on the ground.
+
+### मानचित्र का पैमाना क्या है?
+मानचित्र का पैमाना मानचित्र पर दिखाई गई दूरी और जमीन पर उसकी वास्तविक दूरी के बीच संबंध बताता है।
+
+### What is financial budgeting?
+A budget is a plan for expected income and spending over a period. Tracking actual spending against the plan can help people understand their choices.
+
+### बजट क्या है?
+बजट किसी अवधि की अनुमानित आय और खर्च की योजना है। वास्तविक खर्च की योजना से तुलना करने पर लोगों को अपने वित्तीय फैसले समझने में मदद मिलती है।
+
+### What is critical thinking?
+Critical thinking means examining claims, evidence, assumptions, and reasoning before reaching a conclusion. It includes being willing to revise a view when better evidence appears.
+
+### आलोचनात्मक सोच क्या है?
+आलोचनात्मक सोच का अर्थ निष्कर्ष पर पहुँचने से पहले दावों, प्रमाणों, मान्यताओं और तर्क की जाँच करना है। बेहतर प्रमाण मिलने पर अपनी राय बदलने के लिए तैयार रहना भी इसका हिस्सा है।
