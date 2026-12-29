@@ -11,6 +11,7 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from app.core.config import settings
+from app.research import ResearchUnavailableError, research as run_research
 
 app = FastAPI(
     title=settings.app_name,
@@ -30,6 +31,11 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],
 )
+
+
+class ResearchRequest(BaseModel):
+    query: str = Field(min_length=3, max_length=300)
+    max_results: int = Field(default=5, ge=2, le=8)
 
 
 class ChatRequest(BaseModel):
@@ -114,6 +120,17 @@ def model_status() -> dict[str, str | bool]:
     if download_error:
         result["download_error"] = download_error
     return result
+
+
+@app.post("/api/research")
+def web_research(request: ResearchRequest) -> dict:
+    """Search several web sources and return their excerpts and links."""
+    try:
+        return run_research(request.query, request.max_results)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except ResearchUnavailableError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
 @app.post("/api/chat")
