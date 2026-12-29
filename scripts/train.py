@@ -10,7 +10,7 @@ import torch
 import torch.nn.functional as F
 
 from ganges.model import GangesTransformer
-from ganges.tokenizer import CharTokenizer
+from ganges.bpe_tokenizer import BPETokenizer
 
 
 def get_batch(
@@ -29,6 +29,7 @@ def main() -> None:
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--seq-len", type=int, default=128)
     parser.add_argument("--learning-rate", type=float, default=3e-4)
+    parser.add_argument("--vocab-size", type=int, default=256)
     parser.add_argument("--output", default="checkpoints/ganges-small.pt")
     args = parser.parse_args()
 
@@ -45,7 +46,7 @@ def main() -> None:
         )
 
     text = data_path.read_text(encoding="utf-8")
-    tokenizer = CharTokenizer.from_text(text)
+    tokenizer = BPETokenizer.from_text(text, vocab_size=args.vocab_size)
     encoded = torch.tensor(tokenizer.encode(text), dtype=torch.long)
     if len(encoded) <= args.seq_len + 1:
         raise SystemExit(
@@ -67,7 +68,7 @@ def main() -> None:
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.learning_rate)
 
     print(f"Device: {device}")
-    print(f"Characters: {len(text):,} | Vocabulary: {tokenizer.vocab_size}")
+    print(f"Characters: {len(text):,} | BPE vocabulary: {tokenizer.vocab_size}")
     print("Training from randomly initialized weights; no pretrained model is loaded.")
 
     for step in range(1, args.steps + 1):
