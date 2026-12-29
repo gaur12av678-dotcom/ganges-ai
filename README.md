@@ -22,6 +22,7 @@ The FastAPI app serves a simple chat page at `/` and provides:
 - `GET /health` — API health check.
 - `GET /api/status` — checks whether the model checkpoint exists.
 - `POST /api/chat` — generates a reply using the Ganges Transformer only.
+- `POST /api/research` — searches multiple web results and returns source titles, excerpts, and links. Search excerpts are not independently verified facts.
 
 ### Run it
 
@@ -47,6 +48,10 @@ The FastAPI app serves a simple chat page at `/` and provides:
 The default checkpoint path is `checkpoints/ganges-starter.pt`. To use another path, set the `GANGES_MODEL_CHECKPOINT` environment variable. Model weights are excluded from Git by `.gitignore`; do not commit large checkpoints to the repository.
 
 If the checkpoint is missing, the chat page still opens but the chat API returns a clear setup message. The current model is a tiny learning experiment, not a reliable general-purpose assistant.
+
+## Initial research system
+
+The first research endpoint uses the `ddgs` search library and returns up to eight distinct web results. It does not claim that the scratch-trained model has verified or synthesized the findings. Users should open and compare the original source pages. A future phase can add page extraction, source-quality checks, persistent research history, and carefully reviewed model training data.
 
 ## Initial stack
 
