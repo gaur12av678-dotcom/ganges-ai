@@ -7,6 +7,8 @@ import torch
 
 from ganges.model import GangesTransformer
 from ganges.tokenizer import CharTokenizer
+from ganges.bpe_tokenizer import BPETokenizer
+import json
 
 
 class ModelNotReadyError(RuntimeError):
@@ -33,7 +35,11 @@ class GangesGenerator:
                     f"Tokenizer file was not found: '{tokenizer_path}'. "
                     "Keep the checkpoint and matching tokenizer JSON together."
                 )
-            self.tokenizer = CharTokenizer.load(tokenizer_path)
+            tokenizer_data = json.loads(tokenizer_path.read_text(encoding="utf-8"))
+            if tokenizer_data.get("type") == "bpe":
+                self.tokenizer = BPETokenizer.load(tokenizer_path)
+            else:
+                self.tokenizer = CharTokenizer.load(tokenizer_path)
             self.model = GangesTransformer(**config).to(self.device)
             self.model.load_state_dict(checkpoint["model_state_dict"])
             self.model.eval()
